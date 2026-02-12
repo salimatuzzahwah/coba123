@@ -1,0 +1,2 @@
+CREATE TABLE akun ( id SERIAL PRIMARY KEY, nama VARCHAR(100) NOT NULL, saldo DECIMAL(10, 2) NOT NULL );
+INSERT INTO akun (nama, saldo) VALUES ('Akun A', 1000.00), ('Akun B', 2000.00), ('Akun C', 1500.00), ('Akun D', 3000.00);
